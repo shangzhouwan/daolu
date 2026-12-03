@@ -102,7 +102,7 @@ const myData = {
     },
     {
       "id": 1794547986588,
-      "name": "史博文",
+      "name": "史博闻",
       "type": "捐资",
       "amount": 800,
       "note": ""
